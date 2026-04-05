@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+pandas
+cvzone
+numpy
+torch
